@@ -2,7 +2,7 @@
 
 def configMap = [
     project : "roboshop",
-    component : "shipping"
+    component : "payment"
 ]
 
 if (! env.BRANCH_NAME.equalsIgnoreCase('main') ) { // if not equals to main
